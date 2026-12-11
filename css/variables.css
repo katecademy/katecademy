@@ -1,0 +1,44 @@
+/* =========================================================================
+KateCademy 官網｜全站設計變數總控台（清爽蘇打無黑框版）
+日後想微調配色、字體、圓角或最大寬度，只需要修改這個檔案！
+========================================================================= */
+
+:root {
+/* 1. 背景與文字色 /
+--bg-cream: #f7f5ee;       / 溫暖米白底色 /
+--bg-white: #ffffff;
+--text-main: #333333;      / 深灰炭黑，比純黑柔和 */
+--text-muted: #767676;
+--border-light: #e6e2d5;
+
+/* 2. 清爽蘇打四組高明度粉彩色 */
+--pastel-yellow: #f7e878;
+--pastel-yellow-soft: #fcf4b6;
+
+--pastel-peach: #f9b5a0;
+--pastel-peach-soft: #fdd5c8;
+
+--pastel-blue: #8bd6f5;
+--pastel-blue-soft: #c5ebfb;
+
+--pastel-mint: #aee6c5;
+--pastel-mint-soft: #d7f3e2;
+
+/* 3. 功能輔助色（LINE 官方帳號柔綠、準備中標籤） */
+--line-soft: #9ce0b5;
+--line-deep: #2b6e44;
+--coming-text: #8f4733;
+
+/* 4. 字體設定 */
+--font-sans: "Quicksand", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+--font-script: "Caveat", cursive;
+
+/* 5. 版面尺寸與圓角 */
+--max-width: 1040px;
+--radius-sm: 8px;
+--radius-md: 16px;
+--radius-pill: 999px;
+
+/* 6. 過場動畫 */
+--transition: 0.25s ease;
+}
