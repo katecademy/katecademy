@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KateCademy｜地理與社會科教學工作室</title>
+
+  <!-- Google Fonts：日系圓潤黑體 + 英文手寫點綴字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Noto+Sans+TC:wght@400;500;700&family=Quicksand:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- 先載入全站設計變數，再載入主版面樣式 -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= 1. 頂部三色拼貼主視覺 ================= -->
+  <header class="hero" id="site-hero">
+    <div class="hero-bg-grid" aria-hidden="true">
+      <div class="hero-col bg-yellow"></div>
+      <div class="hero-col bg-peach"></div>
+      <div class="hero-col bg-mint"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title" title="回到品牌首頁">KateCademy</h1>
+      <p class="hero-subtitle" id="hero-subtitle">SOCIAL &amp; GEO STUDIO</p>
+      <p class="hero-tagline" id="hero-tagline">把地理與社會科，變成看得懂的世界</p>
+    </div>
+  </header>
+
+  <!-- ================= 2. 橫向主導覽列（支援雙頁與錨點切換） ================= -->
+  <nav class="site-nav" aria-label="主導覽">
+    <ul class="nav-list" id="nav-list">
+      <!-- 由 js/main.js 讀取 js/data.js 自動渲染 -->
+    </ul>
+  </nav>
+
+  <!-- =======================================================================
+       PAGE 1：品牌首頁（理念、三大核心亮點、學習流程、4 個教學原則）
+       ======================================================================= -->
+  <main id="page-home" class="page-view">
+
+    <!-- 1-1. 三欄蘇打色塊：教學品牌核心亮點（取代工具箱式分類） -->
+    <section class="category-section" id="sec-highlights" aria-label="教學工作室核心特色">
+      <div class="category-grid" id="highlight-grid">
+        <!-- 由 js/main.js 自動渲染 -->
+      </div>
+    </section>
+
+    <!-- 1-2. 學習如何發生（三步驟大留白區） -->
+    <section class="cream-section" id="sec-method">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="method-title">我們怎麼學</h2>
+          <p class="section-en" id="method-en">HOW WE LEARN</p>
+        </div>
+
+        <div class="steps-grid" id="steps-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-3. KateCademy 的 4 個教學原則 ＋ 虛線角重點白框 -->
+    <section class="cream-section rules-section" id="sec-philosophy">
+      <div class="container">
+        <div class="rules-header">
+          <span class="rules-kicker" id="rules-kicker">先看懂邏輯，再談分數</span>
+          <h2 class="rules-title">
+            <span class="slash-left" aria-hidden="true"></span>
+            <span id="rules-title-text">KateCademy 的 4 個教學原則</span>
+            <span class="slash-right" aria-hidden="true"></span>
+          </h2>
+        </div>
+
+        <ol class="rules-grid" id="rules-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </ol>
+
+        <!-- 底部虛線角重點白框（引導前往家教專頁） -->
+        <div class="callout-box" id="home-callout-box">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       PAGE 2：家教課程與上課須知專頁（網址帶 #tutoring 可直接開啟）
+       ======================================================================= -->
+  <main id="page-tutoring" class="page-view hidden">
+
+    <!-- 2-1. 地理標準化三大課程模組 -->
+    <section class="tutoring-intro" id="sec-modules">
+      <div class="container">
+        <div class="rules-header tutoring-header">
+          <span class="rules-kicker" id="tutoring-kicker">1 對 1 線上教學・不刷題、重理解</span>
+          <h2 class="rules-title">
+            <span class="slash-left" aria-hidden="true"></span>
+            <span id="tutoring-title-text">地理標準化課程模組</span>
+            <span class="slash-right" aria-hidden="true"></span>
+          </h2>
+          <p class="section-lead" id="tutoring-lead"></p>
+        </div>
+
+        <div class="module-grid" id="module-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-2. 預約與開課三步驟 -->
+    <section class="cream-section tutoring-steps-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">預約與開課流程</h2>
+          <p class="section-en">HOW TO START</p>
+        </div>
+
+        <div class="steps-grid" id="tutoring-steps-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-3. 摺疊式《上課須知》與常見問題 FAQ -->
+    <section class="faq-section" id="tutoring-faq">
+      <div class="container">
+        <div class="section-header faq-header">
+          <h2 class="section-title">上課須知與常見問題</h2>
+          <p class="section-en">POLICY &amp; FAQ</p>
+          <p class="section-lead">開課前先了解聯絡方式與請假規範，讓彼此的合作更輕鬆透明。</p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-4. 預約諮詢與 LINE 官方帳號重點框 -->
+    <section class="cream-section contact-section" id="tutoring-contact">
+      <div class="container">
+        <div class="callout-box" id="tutoring-callout-box">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 3. 頁尾 ================= -->
+  <footer class="site-footer">
+    <p id="footer-text">© <span id="current-year"></span> KateCademy. All rights reserved.</p>
+  </footer>
+
+  <!-- 輕量提示視窗（點擊準備中項目或示範連結時顯示，取代 alert） -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 先載入純資料設定檔，再載入渲染與雙頁切換邏輯 -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
